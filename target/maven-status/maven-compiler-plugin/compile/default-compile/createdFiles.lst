@@ -1,0 +1,8 @@
+com\game\controller\GameController.class
+com\game\logic\GameLogic.class
+com\game\model\Player.class
+com\game\db\DatabaseManager.class
+com\game\NumberGuessingGame.class
+com\game\controller\WebController.class
+com\game\dao\PlayerDAO.class
+com\game\logic\GameLogic$GameSession.class

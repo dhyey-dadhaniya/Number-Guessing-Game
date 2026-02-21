@@ -1,0 +1,2 @@
+-- Database schema for Number Guessing Game
+-- Run this in MySQL first

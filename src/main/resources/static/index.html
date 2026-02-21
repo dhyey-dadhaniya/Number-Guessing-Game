@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Number Guessing Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="game-card">
+            <h1>🎯 Number Guessing Game</h1>
+            <p class="subtitle">Guess the number between 1 and 100!</p>
+            
+            <div id="gameSetup" class="game-section">
+                <div class="setup-form">
+                    <label>
+                        <span>Minimum Number:</span>
+                        <input type="number" id="minNumber" value="1" min="1">
+                    </label>
+                    <label>
+                        <span>Maximum Number:</span>
+                        <input type="number" id="maxNumber" value="100" min="2">
+                    </label>
+                    <label>
+                        <span>Max Attempts:</span>
+                        <input type="number" id="maxAttempts" value="10" min="1" max="50">
+                    </label>
+                    <button id="startBtn" class="btn btn-primary">Start New Game</button>
+                </div>
+            </div>
+
+            <div id="gameArea" class="game-section hidden">
+                <div class="game-info">
+                    <div class="info-item">
+                        <span class="label">Range:</span>
+                        <span id="rangeDisplay">1 - 100</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="label">Attempts:</span>
+                        <span id="attemptsDisplay">0 / <span id="maxAttemptsDisplay">10</span></span>
+                    </div>
+                </div>
+
+                <div class="guess-section">
+                    <input 
+                        type="number" 
+                        id="guessInput" 
+                        placeholder="Enter your guess..."
+                        min="1"
+                        max="100"
+                    >
+                    <button id="guessBtn" class="btn btn-primary">Guess</button>
+                </div>
+
+                <div id="messageArea" class="message-area"></div>
+
+                <div class="game-actions">
+                    <button id="newGameBtn" class="btn btn-secondary">New Game</button>
+                </div>
+            </div>
+
+            <div id="gameHistory" class="history-section hidden">
+                <h3>Your Guesses:</h3>
+                <div id="historyList" class="history-list"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
